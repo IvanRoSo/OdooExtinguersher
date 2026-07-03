@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Odoo runtime artifacts
+*.log
+*.pid
+*.sqlite3
+
+# VS Code
+.vscode/
