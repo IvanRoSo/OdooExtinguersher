@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_lot_form_extinguisher_nfc" model="ir.ui.view">
+        <field name="name">stock.lot.form.extinguisher.nfc</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet/group" position="inside">
+                <group string="ExtinTrack Traceability">
+                    <field name="lifecycle_state"/>
+                    <field name="nfc_uid"/>
+                    <field name="qr_code"/>
+                    <field name="nfc_assigned_on" readonly="1"/>
+                    <field name="nfc_assigned_by" readonly="1"/>
+                    <field name="last_trace_datetime" readonly="1"/>
+                    <field name="last_trace_user_id" readonly="1"/>
+                </group>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <notebook>
+                    <page string="Lifecycle Events">
+                        <field name="trace_event_ids" readonly="1">
+                            <list>
+                                <field name="event_datetime"/>
+                                <field name="to_state"/>
+                                <field name="source_channel"/>
+                                <field name="user_id"/>
+                                <field name="location_id"/>
+                                <field name="partner_id"/>
+                                <field name="commercial_vehicle_ref"/>
+                                <field name="note"/>
+                            </list>
+                        </field>
+                    </page>
+                </notebook>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_stock_lot_search_extinguisher_nfc" model="ir.ui.view">
+        <field name="name">stock.lot.search.extinguisher.nfc</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.search_product_lot_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <field name="nfc_uid"/>
+                <field name="qr_code"/>
+                <filter name="filter_extinguisher_only" string="Extinguishers" domain="[('product_id.product_tmpl_id.is_fire_extinguisher', '=', True)]"/>
+                <separator/>
+                <filter name="state_received" string="Arrived" domain="[('lifecycle_state', '=', 'received')]"/>
+                <filter name="state_warehouse" string="Warehouse" domain="[('lifecycle_state', '=', 'warehouse')]"/>
+                <filter name="state_demo" string="Demo" domain="[('lifecycle_state', '=', 'demo')]"/>
+                <filter name="state_sales_vehicle" string="Sales Vehicle" domain="[('lifecycle_state', '=', 'sales_vehicle')]"/>
+                <filter name="state_sold" string="Sold" domain="[('lifecycle_state', '=', 'sold')]"/>
+                <filter name="state_delivered" string="Delivered" domain="[('lifecycle_state', '=', 'delivered')]"/>
+                <filter name="state_repair" string="Repair" domain="[('lifecycle_state', '=', 'repair')]"/>
+                <filter name="state_returned" string="Returned" domain="[('lifecycle_state', '=', 'returned')]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_extinguisher_units" model="ir.actions.act_window">
+        <field name="name">Extinguisher Units</field>
+        <field name="res_model">stock.lot</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('product_id.product_tmpl_id.is_fire_extinguisher', '=', True)]</field>
+        <field name="context">{'search_default_filter_extinguisher_only': 1}</field>
+    </record>
+</odoo>

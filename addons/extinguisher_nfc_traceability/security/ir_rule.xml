@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rule_extinguisher_trace_event_user_company" model="ir.rule">
+        <field name="name">ExtinTrack Lifecycle Event Company</field>
+        <field name="model_id" ref="model_extinguisher_trace_event"/>
+        <field name="groups" eval="[Command.link(ref('extinguisher_nfc_traceability.group_extinguisher_nfc_user'))]"/>
+        <field name="domain_force">[('lot_id.company_id', 'in', user.company_ids.ids)]</field>
+    </record>
+</odoo>

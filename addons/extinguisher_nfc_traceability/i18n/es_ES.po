@@ -1,0 +1,198 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* extinguisher_nfc_traceability
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"POT-Creation-Date: 2026-07-03 00:00+0000\n"
+"PO-Revision-Date: 2026-07-03 00:00+0000\n"
+"Last-Translator: Iván Rosario Dev\n"
+"Language-Team: es_ES\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.menu,name:extinguisher_nfc_traceability.menu_extinguisher_nfc_root
+msgid "ExtinTrack"
+msgstr "ExtinTrack"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.menu,name:extinguisher_nfc_traceability.menu_extinguisher_units
+#: model:ir.actions.act_window,name:extinguisher_nfc_traceability.action_extinguisher_units
+msgid "Extinguisher Units"
+msgstr "Unidades de Extintor"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.menu,name:extinguisher_nfc_traceability.menu_extinguisher_trace_events
+#: model:ir.actions.act_window,name:extinguisher_nfc_traceability.action_extinguisher_trace_events
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_form_extinguisher_nfc
+msgid "Lifecycle Events"
+msgstr "Eventos de Ciclo de Vida"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_product_template__is_fire_extinguisher
+msgid "Is Fire Extinguisher"
+msgstr "Es Extintor"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__lifecycle_state
+msgid "Lifecycle State"
+msgstr "Estado del Ciclo de Vida"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__nfc_uid
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_extinguisher_trace_event__nfc_uid
+msgid "NFC UID"
+msgstr "UID NFC"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__qr_code
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_extinguisher_trace_event__qr_code
+msgid "QR Code"
+msgstr "Código QR"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__nfc_assigned_on
+msgid "NFC Assigned On"
+msgstr "NFC Asignado el"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__nfc_assigned_by
+msgid "NFC Assigned By"
+msgstr "NFC Asignado por"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__last_trace_datetime
+msgid "Last Trace Datetime"
+msgstr "Fecha/Hora de Última Traza"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields,field_description:extinguisher_nfc_traceability.field_stock_lot__last_trace_user_id
+msgid "Last Trace User"
+msgstr "Usuario de Última Traza"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_form_extinguisher_nfc
+msgid "ExtinTrack Traceability"
+msgstr "Trazabilidad ExtinTrack"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Extinguishers"
+msgstr "Extintores"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Arrived"
+msgstr "Recibido"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Warehouse"
+msgstr "Almacén"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Demo"
+msgstr "Demostración"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Sales Vehicle"
+msgstr "Vehículo Comercial"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Sold"
+msgstr "Vendido"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Delivered"
+msgstr "Entregado"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Repair"
+msgstr "Reparación"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.ui.view,arch_db:extinguisher_nfc_traceability.view_stock_lot_search_extinguisher_nfc
+msgid "Returned"
+msgstr "Retornado"
+
+#. module: extinguisher_nfc_traceability
+#: model:res.groups,name:extinguisher_nfc_traceability.group_extinguisher_nfc_user
+msgid "ExtinTrack User"
+msgstr "Usuario ExtinTrack"
+
+#. module: extinguisher_nfc_traceability
+#: model:res.groups,name:extinguisher_nfc_traceability.group_extinguisher_nfc_manager
+msgid "ExtinTrack Manager"
+msgstr "Administrador ExtinTrack"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.rule,name:extinguisher_nfc_traceability.rule_extinguisher_trace_event_user_company
+msgid "ExtinTrack Lifecycle Event Company"
+msgstr "Evento de Ciclo de Vida ExtinTrack por Compañía"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__received
+msgid "Arrived at Warehouse"
+msgstr "Llegado a Almacén"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__warehouse
+msgid "In Warehouse"
+msgstr "En Almacén"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__demo
+msgid "In Demonstration"
+msgstr "En Demostración"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__sales_vehicle
+msgid "In Sales Vehicle"
+msgstr "En Vehículo Comercial"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__sold
+msgid "Sold"
+msgstr "Vendido"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__delivered
+msgid "Delivered"
+msgstr "Entregado"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__repair
+msgid "Under Repair"
+msgstr "En Reparación"
+
+#. module: extinguisher_nfc_traceability
+#: model:ir.model.fields.selection,name:extinguisher_nfc_traceability.selection__stock_lot__lifecycle_state__returned
+msgid "Returned"
+msgstr "Retornado"
+
+#. module: extinguisher_nfc_traceability
+#: code:addons/extinguisher_nfc_traceability/models/traceability_service.py:0
+#, python-format
+msgid "NFC UID is required."
+msgstr "El UID NFC es obligatorio."
+
+#. module: extinguisher_nfc_traceability
+#: code:addons/extinguisher_nfc_traceability/models/traceability_service.py:0
+#, python-format
+msgid "NFC tag assigned."
+msgstr "Etiqueta NFC asignada."
+
+#. module: extinguisher_nfc_traceability
+#: code:addons/extinguisher_nfc_traceability/models/stock_lot.py:0
+#, python-format
+msgid "Provide nfc_uid or serial_number."
+msgstr "Debes informar nfc_uid o serial_number."

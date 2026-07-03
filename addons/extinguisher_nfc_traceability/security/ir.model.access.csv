@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_extinguisher_trace_event_user,extinguisher.trace.event.user,model_extinguisher_trace_event,extinguisher_nfc_traceability.group_extinguisher_nfc_user,1,0,0,0
+access_extinguisher_trace_event_manager,extinguisher.trace.event.manager,model_extinguisher_trace_event,extinguisher_nfc_traceability.group_extinguisher_nfc_manager,1,1,1,1

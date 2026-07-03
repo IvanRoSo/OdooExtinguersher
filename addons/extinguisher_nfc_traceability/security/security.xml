@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_extinguisher_nfc_user" model="res.groups">
+        <field name="name">ExtinTrack User</field>
+        <field name="implied_ids" eval="[Command.link(ref('base.group_user')), Command.link(ref('stock.group_stock_user'))]"/>
+    </record>
+
+    <record id="group_extinguisher_nfc_manager" model="res.groups">
+        <field name="name">ExtinTrack Manager</field>
+        <field name="implied_ids" eval="[Command.link(ref('extinguisher_nfc_traceability.group_extinguisher_nfc_user')), Command.link(ref('stock.group_stock_manager'))]"/>
+    </record>
+</odoo>

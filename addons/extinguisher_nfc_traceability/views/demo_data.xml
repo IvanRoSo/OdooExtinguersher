@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_demo_extinguisher_co2_5kg" model="product.template">
+        <field name="name">Extintor CO2 5kg Demo</field>
+        <field name="default_code">EXT-CO2-5KG</field>
+        <field name="type">consu</field>
+        <field name="is_fire_extinguisher">True</field>
+        <field name="tracking">serial</field>
+    </record>
+</odoo>

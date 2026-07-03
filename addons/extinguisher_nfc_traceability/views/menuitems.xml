@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_extinguisher_nfc_root"
+        name="ExtinTrack"
+        sequence="60"
+        groups="extinguisher_nfc_traceability.group_extinguisher_nfc_user"
+    />
+
+    <menuitem
+        id="menu_extinguisher_units"
+        name="Extinguisher Units"
+        parent="menu_extinguisher_nfc_root"
+        action="action_extinguisher_units"
+        sequence="10"
+        groups="extinguisher_nfc_traceability.group_extinguisher_nfc_user"
+    />
+
+    <menuitem
+        id="menu_extinguisher_trace_events"
+        name="Lifecycle Events"
+        parent="menu_extinguisher_nfc_root"
+        action="action_extinguisher_trace_events"
+        sequence="20"
+        groups="extinguisher_nfc_traceability.group_extinguisher_nfc_manager"
+    />
+</odoo>
